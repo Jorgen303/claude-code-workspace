@@ -6,6 +6,6 @@ A workspace for experimenting with Claude Code.
 
 Clone the repo and open it in your editor of choice.
 
-## Usaeg
+## Usage
 
 More details coming soon.
